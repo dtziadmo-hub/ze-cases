@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; connect-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#1b1e22">
+<meta name="apple-mobile-web-app-title" content="ZE">
+<meta name="format-detection" content="telephone=no">
+<title>ZE Case Manager</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><img src="icon-180.png" alt="" width="34" height="34"><h1>ZE Case Manager</h1></header>
+<main>
+  <section id="install" hidden>
+    <h2>نزّل ZE على الايفون</h2>
+    <ol>
+      <li>افتح الصفحة دي في Safari.</li>
+      <li>دوس زرار المشاركة <span class="key">Share</span>.</li>
+      <li>اختار <span class="key">Add to Home Screen</span> وبعدين <span class="key">Add</span>.</li>
+      <li>افتح ZE من الشاشة الرئيسية وكمّل من هناك.</li>
+    </ol>
+    <p class="muted">محتاج iOS 16.4 أو أحدث.</p>
+  </section>
+
+  <section id="old" hidden>
+    <h2>الإشعارات مش متاحة هنا</h2>
+    <p>المسجات محتاجة iOS 16.4 أو أحدث، ولازم تفتح ZE من الشاشة الرئيسية.</p>
+  </section>
+
+  <section id="enable" hidden>
+    <h2>شغّل المسجات</h2>
+    <p>عشان ZE يبعتلك أول ما الحالة تخلص.</p>
+    <button id="allow" class="primary">السماح بالإشعارات</button>
+  </section>
+
+  <section id="denied" hidden>
+    <h2>الإشعارات مقفولة</h2>
+    <p>افتح إعدادات الايفون، وبعدين Notifications، وبعدين ZE، وشغّل Allow Notifications.</p>
+  </section>
+
+  <section id="pair" hidden>
+    <h2>اربط الكمبيوتر</h2>
+    <ol>
+      <li>دوس <b>نسخ الكود</b>.</li>
+      <li>ابعت الكود لنفسك، مثلا على واتساب أو الإيميل.</li>
+      <li>على الكمبيوتر افتح صفحة iPhone في ZE، والصق الكود، ودوس Connect.</li>
+    </ol>
+    <div class="row">
+      <button id="copy" class="primary">نسخ الكود</button>
+      <button id="share">مشاركة</button>
+    </div>
+    <p class="muted">الكود ده للكمبيوتر بتاعك بس. ماتبعتهوش لحد تاني.</p>
+  </section>
+
+  <p id="note" role="status" aria-live="polite"></p>
+
+  <section id="cases" hidden>
+    <div class="head"><h2>الحالات المفتوحة</h2><span id="when" class="muted"></span></div>
+    <ul id="caseList"></ul>
+    <p id="more" class="muted"></p>
+  </section>
+
+  <section id="messages" hidden>
+    <h2>المسجات</h2>
+    <ul id="messageList"></ul>
+  </section>
+
+  <button id="again" class="flat" hidden>ربط كمبيوتر من جديد</button>
+</main>
+<script src="store.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

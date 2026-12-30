@@ -1,0 +1,31 @@
+:root { color-scheme: dark; --bg: #1b1e22; --panel: #24282d; --line: #353b42; --text: #e8eaec; --muted: #a3abb3; --silver: #d3d8dc; --green: #6fce97; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 -apple-system, "SF Arabic", "Segoe UI", sans-serif;
+  padding: env(safe-area-inset-top) max(16px, env(safe-area-inset-right)) calc(24px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); }
+header { display: flex; align-items: center; gap: 10px; padding: 14px 0; direction: ltr; }
+header img { border-radius: 8px; }
+h1 { font-size: 18px; margin: 0; font-weight: 600; }
+h2 { font-size: 19px; margin: 0 0 8px; }
+main { max-width: 620px; margin: 0 auto; display: grid; gap: 14px; }
+section { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+p { margin: 6px 0; }
+ol { margin: 0 0 8px; padding-inline-start: 24px; }
+li { margin: 7px 0; }
+.key { direction: ltr; unicode-bidi: isolate; background: #323840; border-radius: 6px; padding: 1px 7px; font-size: 15px; }
+.muted { color: var(--muted); font-size: 15px; }
+.row { display: flex; gap: 10px; }
+button { font: inherit; font-weight: 600; min-height: 48px; padding: 8px 18px; border-radius: 12px; border: 1px solid var(--line); background: #323840; color: var(--text); flex: 1; }
+button.primary { background: var(--silver); color: #15171a; border-color: var(--silver); width: 100%; }
+button.flat { background: none; border: none; color: var(--muted); font-weight: 400; }
+button:disabled { opacity: .5; }
+button:focus-visible { outline: 3px solid #8fb8e8; outline-offset: 2px; }
+#note:empty { display: none; }
+.head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+ul { list-style: none; margin: 0; padding: 0; }
+ul li { margin: 0; padding: 11px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+ul li:first-child { border-top: 0; }
+ul b, ul span { display: block; }
+ul b { unicode-bidi: plaintext; text-align: right; }
+ul span { color: var(--muted); font-size: 15px; white-space: pre-line; }
+.done b { color: var(--green); }
